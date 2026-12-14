@@ -14,22 +14,22 @@ I build **3D and AR shopping experiences**, **custom web systems** and **AI chat
 
 ## 🚀 Featured Projects
 
-### 🧶 AR Carpet Viewer — "View it in your room"
-Live on [manasra-carpet.com](https://manasra-carpet.com). A web AR viewer that lets carpet shoppers see a rug in a ready-made room or in a photo of their own room before they buy.
+### 🧶 [AR Carpet Viewer — "View it in your room"](https://github.com/bilal-qunaibe/carpet-ar-viewer)
+Live on [manasra-carpet.com](https://manasra-carpet.com) · [public demo](https://bilal-qunaibe.github.io/carpet-ar-viewer/). A web AR viewer that lets carpet shoppers see a rug in a ready-made room or in a photo of their own room before they buy.
 - 500+ 3D rug models built and published on the store
 - Customer room-photo upload with rug size control
 - Realistic 3D living-room scene built in Blender, exported to GLB and USDZ
 - Packaged as a store app on the Noqta developer platform
 
-**Tech:** Blender · Web AR · GLB/USDZ · JavaScript
+**Tech:** Blender · Web AR · GLB/USDZ · JavaScript · Canvas homography
 
-### 💬 AI Sales Assistant for an Online Carpet Store
-Live on [manasra-carpet.com](https://manasra-carpet.com) next to the AR viewer.
+### 💬 [AI Sales Assistant for an Online Carpet Store](https://github.com/bilal-qunaibe/ai-sales-chatbot)
+Live on [manasra-carpet.com](https://manasra-carpet.com) next to the AR viewer. The public repo runs on a sample catalog.
 - Reads the live product catalog and answers customers in Arabic, Hebrew and English
 - Sends customers to the right product page and hands off to WhatsApp
 - Suggests the AR viewer when a customer is unsure about color or size
 
-**Tech:** Claude via Vertex AI · Firebase
+**Tech:** TypeScript · Firebase Cloud Functions · Vertex AI (Gemini / Claude) · WooCommerce Store API
 
 ### 📊 [Manasra ERP — Attendance & Payroll System](https://github.com/bilal-qunaibe/manasra-erp-system)
 An attendance and payroll system I built for **Manasra Aloula Galleria** to manage employee attendance, working hours and overtime.
